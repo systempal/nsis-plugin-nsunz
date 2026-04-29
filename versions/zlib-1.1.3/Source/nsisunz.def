@@ -1,0 +1,5 @@
+LIBRARY nsisunz
+EXPORTS
+	Unzip
+	UnzipToLog
+	UnzipToStack
